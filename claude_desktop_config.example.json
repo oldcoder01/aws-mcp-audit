@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "aws-mcp-audit": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\D_Drive\\Dev\\aws-mcp-audit",
+        "run",
+        "python",
+        "-m",
+        "aws_mcp_audit.server"
+      ]
+    }
+  }
+}
